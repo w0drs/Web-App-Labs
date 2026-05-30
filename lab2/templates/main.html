@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-8 offset-md-2">
+        <div class="card mb-4">
+            <div class="card-header bg-primary text-white">
+                <h2 class="mb-0">Лабораторная работа по Flask</h2>
+            </div>
+            <div class="card-body">
+                <h4 class="card-title">Задание:</h4>
+                <p class="card-text">Разработать веб-приложение на Flask, которое включает:</p>
+                <ul class="list-group list-group-flush mb-3">
+                    <li class="list-group-item">
+                        <strong>✓ Страница с параметрами запроса</strong> - отображение строки запроса, тела запроса и cookies
+                    </li>
+                    <li class="list-group-item">
+                        <strong>✓ Страница проверки телефонного номера</strong> - валидация российских номеров телефона в различных форматах
+                    </li>
+                </ul>
+                
+                <h4 class="card-title mt-4">Функциональность приложения:</h4>
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="card mb-3">
+                            <div class="card-body">
+                                <h5 class="card-title">📊 Данные запроса</h5>
+                                <p class="card-text">Страница отображает:</p>
+                                <ul>
+                                    <li>Параметры URL (query string)</li>
+                                    <li>Данные из тела запроса</li>
+                                    <li>Все cookies браузера</li>
+                                </ul>
+                                <a href="/request-info" class="btn btn-sm btn-outline-primary">Перейти</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card mb-3">
+                            <div class="card-body">
+                                <h5 class="card-title">📞 Проверка телефона</h5>
+                                <p class="card-text">Принимает номера в форматах:</p>
+                                <ul>
+                                    <li>+7 (123) 456-75-90</li>
+                                    <li>8(123)4567590</li>
+                                    <li>123-456-7890 и другие</li>
+                                </ul>
+                                <a href="/phone-form" class="btn btn-sm btn-outline-primary">Перейти</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <h2 class="mb-0">Студент</h2>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-8">
+                        <table class="table table-borderless">
+                            <tr>
+                                <th width="150">Фамилия Имя:</th>
+                                <td>Голик Дмитрий</td>
+                            </tr>
+                            <tr>
+                                <th>Группа:</th>
+                                <td>241-327</td>
+                            </tr>
+                            <tr>
+                                <th>Предмет:</th>
+                                <td>Веб-разработка</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <div class="card-footer text-muted">
+                <small>Студенческий проект по созданию веб-приложения на Flask</small>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
