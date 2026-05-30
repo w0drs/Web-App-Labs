@@ -1,0 +1,28 @@
+test_func
+2026-02-13 13:11:47.601107
+args: (), kwargs: {}
+result: Ошибка: test_func() missing 2 required positional arguments: 'a' and 'b'
+2026-02-13 13:11:47.601120
+0:00:00.000013
+----------------------------------------
+test_func
+2026-02-13 13:13:28.369904
+args: (), kwargs: {}
+result: Ошибка: test_func() missing 2 required positional arguments: 'a' and 'b'
+2026-02-13 13:13:28.369918
+0:00:00.000014
+----------------------------------------
+test_func
+2026-02-13 13:13:32.970614
+args: (), kwargs: {}
+result: Ошибка: test_func() missing 2 required positional arguments: 'a' and 'b'
+2026-02-13 13:13:32.970627
+0:00:00.000013
+----------------------------------------
+test_func
+2026-02-13 13:13:52.689014
+args: (), kwargs: {}
+result: Ошибка: test_func() missing 2 required positional arguments: 'a' and 'b'
+2026-02-13 13:13:52.689027
+0:00:00.000013
+----------------------------------------
